@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:42:56.738Z",
+  "generatedAt": "2026-12-06T21:31:16.253Z",
   "date": "2026-12-06",
   "group": "GPV1.1",
   "source": "ДТЕК",
@@ -27,7 +27,7 @@
     }
   ],
   "weatherAvailable": true,
-  "weatherFetchedAt": "2026-12-06T13:42:56.738Z",
+  "weatherFetchedAt": "2026-12-06T21:31:16.253Z",
   "refresh": {
     "dtekMinutes": 5,
     "weatherMinutes": 30
