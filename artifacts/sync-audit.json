@@ -1,43 +1,48 @@
 {
-  "generatedAt": "2026-12-14T09:59:36.194Z",
-  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T07:33:36.983Z",
+  "date": "2026-12-15",
   "group": "GPV1.1",
-  "source": "резервна копія даних ДТЕК",
+  "source": "ДТЕК",
   "scheduleAvailable": true,
   "periods": [
     {
       "begin": "00:00",
+      "end": "02:00",
+      "power": true
+    },
+    {
+      "begin": "02:00",
       "end": "02:30",
       "power": false
     },
     {
       "begin": "02:30",
-      "end": "09:00",
+      "end": "06:00",
       "power": true
     },
     {
-      "begin": "09:00",
-      "end": "13:30",
+      "begin": "06:00",
+      "end": "10:30",
       "power": false
     },
     {
-      "begin": "13:30",
-      "end": "18:30",
+      "begin": "10:30",
+      "end": "15:30",
       "power": true
     },
     {
-      "begin": "18:30",
-      "end": "23:00",
+      "begin": "15:30",
+      "end": "22:00",
       "power": false
     },
     {
-      "begin": "23:00",
+      "begin": "22:00",
       "end": "24:00",
       "power": true
     }
   ],
-  "weatherAvailable": false,
-  "weatherFetchedAt": null,
+  "weatherAvailable": true,
+  "weatherFetchedAt": "2026-12-15T07:33:36.983Z",
   "refresh": {
     "dtekMinutes": 5,
     "weatherMinutes": 30
