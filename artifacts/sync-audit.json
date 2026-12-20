@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:14:00.151Z",
+  "generatedAt": "2026-12-20T20:10:29.222Z",
   "date": "2026-12-20",
   "group": "GPV1.1",
   "source": "ДТЕК",
@@ -17,17 +17,17 @@
     },
     {
       "begin": "17:00",
-      "end": "22:30",
+      "end": "23:30",
       "power": true
     },
     {
-      "begin": "22:30",
+      "begin": "23:30",
       "end": "24:00",
       "power": false
     }
   ],
   "weatherAvailable": true,
-  "weatherFetchedAt": "2026-12-20T16:14:00.151Z",
+  "weatherFetchedAt": "2026-12-20T20:10:29.222Z",
   "refresh": {
     "dtekMinutes": 5,
     "weatherMinutes": 30
