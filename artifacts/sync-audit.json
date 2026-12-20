@@ -1,38 +1,33 @@
 {
-  "generatedAt": "2026-12-19T21:56:45.436Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T00:42:22.337Z",
+  "date": "2026-12-20",
   "group": "GPV1.1",
   "source": "ДТЕК",
   "scheduleAvailable": true,
   "periods": [
     {
       "begin": "00:00",
-      "end": "07:30",
+      "end": "12:00",
       "power": true
     },
     {
-      "begin": "07:30",
-      "end": "08:00",
+      "begin": "12:00",
+      "end": "17:00",
       "power": false
     },
     {
-      "begin": "08:00",
-      "end": "16:00",
+      "begin": "17:00",
+      "end": "22:30",
       "power": true
     },
     {
-      "begin": "16:00",
-      "end": "20:00",
-      "power": false
-    },
-    {
-      "begin": "20:00",
+      "begin": "22:30",
       "end": "24:00",
-      "power": true
+      "power": false
     }
   ],
   "weatherAvailable": true,
-  "weatherFetchedAt": "2026-12-19T21:56:45.436Z",
+  "weatherFetchedAt": "2026-12-20T00:42:22.337Z",
   "refresh": {
     "dtekMinutes": 5,
     "weatherMinutes": 30
