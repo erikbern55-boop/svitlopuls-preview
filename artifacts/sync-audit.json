@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:03:24.008Z",
+  "generatedAt": "2027-01-01T03:45:19.315Z",
   "date": "2027-01-01",
   "group": "GPV1.1",
   "source": "резервна копія даних ДТЕК",
@@ -7,11 +7,11 @@
   "periods": [
     {
       "begin": "00:00",
-      "end": "04:30",
+      "end": "01:30",
       "power": false
     },
     {
-      "begin": "04:30",
+      "begin": "01:30",
       "end": "07:30",
       "power": true
     },
@@ -27,17 +27,12 @@
     },
     {
       "begin": "18:00",
-      "end": "22:00",
-      "power": false
-    },
-    {
-      "begin": "22:00",
       "end": "24:00",
-      "power": true
+      "power": false
     }
   ],
   "weatherAvailable": true,
-  "weatherFetchedAt": "2026-12-31T23:03:24.008Z",
+  "weatherFetchedAt": "2027-01-01T03:45:19.315Z",
   "refresh": {
     "dtekMinutes": 5,
     "weatherMinutes": 30
